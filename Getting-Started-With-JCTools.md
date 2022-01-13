@@ -1,6 +1,6 @@
 Welcome to the JCTools! In all probability you have been using JCTools for a while without knowing it, but we are delighted to have a more direct relationship with your code. Having said that, JCTools serves a fairly narrow set of requirements. This page should help you understand what this library is about, when to use it, and what to expect. Let's start!
 
-> Give a girl a program, and she is frustrated for a day. Teach her how to program and she will be frustrated for a lifetime.
+> Give a X a program, and X is frustrated for a day. Teach X how to program and X will be frustrated for a lifetime.
 
 # Overview
 JCTools offers complimentary concurrent data structures for the Java ecosystem which are not covered by the JDK:
